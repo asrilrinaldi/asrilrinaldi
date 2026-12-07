@@ -1,5 +1,5 @@
 - Linkedin : https://id.linkedin.com/in/asrilrinaldi
-- Instagram : asrilrinaldi_
+- Instagram : as.rinald
 - email : asril.rinaldi@gmail.com
 
 <!---
